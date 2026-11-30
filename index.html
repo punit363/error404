@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#e7e1d3" />
+    <meta
+      name="description"
+      content="Field & Ribbon. A small antique shop for old typewriters. Choose a machine with a story, and begin your own."
+    />
+    <title>Field & Ribbon · Antique Typewriters</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link
+      rel="preload"
+      href="/fonts/libre-caslon.ttf"
+      as="font"
+      type="font/ttf"
+      crossorigin
+    />
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body class="shop-page">
+    <a class="skip-link" href="#collection">Skip to the collection</a>
+    <header class="shop-header frame">
+      <a class="wordmark" href="/" aria-label="Field and Ribbon, home"
+        >Field <i>&</i> Ribbon<span>Antique typewriters</span></a
+      >
+      <nav aria-label="Shop navigation">
+        <a class="nav-current" href="#collection">The collection</a
+        ><a href="#about">Our little shop</a>
+      </nav>
+      <span class="header-note"
+        >Good stories begin<br />with a single key.</span
+      >
+    </header>
+    <main>
+      <section class="shop-intro frame" aria-labelledby="shop-title">
+        <div>
+          <h1 id="shop-title">Old keys. <em>New stories.</em></h1>
+        </div>
+        <div class="intro-aside">
+          <p>
+            Antique typewriters with a past.<br />Find the one for your next
+            story.
+          </p>
+          <a class="text-link" href="#collection">Browse the shelves</a>
+        </div>
+      </section>
+      <section
+        class="collection frame"
+        id="collection"
+        aria-labelledby="collection-title"
+      >
+        <div class="collection-heading">
+          <h2 id="collection-title">The shop shelves</h2>
+          <span>Choose a machine. Take a closer look.</span>
+        </div>
+        <div class="shop-cabinet">
+          <div class="cabinet-cornice" aria-hidden="true">
+            <span>The writing collection</span>
+          </div>
+          <div class="shelf-wall" id="shelf-wall">
+            <article class="product" data-product="0">
+              <div class="product-label">
+                <div>
+                  <h3>The Novelist</h3>
+                  <p>Black enamel · c. 1930</p>
+                </div>
+                <span class="price-tag">₹18,500</span>
+              </div>
+              <button
+                class="product-view"
+                data-open-product="0"
+                aria-label="Inspect The Novelist, 18,500 rupees"
+              >
+                <img
+                  src="/catalogue/typewriter-1.png"
+                  class="machine-image ready"
+                  width="600"
+                  height="420"
+                  alt="A dark enamel mechanical typewriter with round ivory keys"
+                /><span class="machine-fallback">The Novelist</span>
+              </button>
+            </article>
+            <article class="product" data-product="1">
+              <div class="product-label">
+                <div>
+                  <h3>The Weekender</h3>
+                  <p>Olive green · c. 1950</p>
+                </div>
+                <span class="price-tag">₹12,800</span>
+              </div>
+              <button
+                class="product-view"
+                data-open-product="1"
+                aria-label="Inspect The Weekender, 12,800 rupees"
+              >
+                <img
+                  src="/catalogue/typewriter-2.png"
+                  class="machine-image ready"
+                  width="600"
+                  height="420"
+                  alt="An olive green portable typewriter with cream keys"
+                /><span class="machine-fallback">The Weekender</span>
+              </button>
+            </article>
+            <article class="product haunted-product" data-product="2">
+              <div class="product-label">
+                <div>
+                  <h3>The Unlisted</h3>
+                  <p>Previous owner unknown</p>
+                </div>
+                <a
+                  class="price-tag smudged-tag"
+                  href="/offers/the-last-correspondent"
+                  aria-label="Smudged price, 666. Inspect this typewriter"
+                  ><span class="smudged-currency">₹</span>666<span
+                    class="ink-smudge"
+                    aria-hidden="true"
+                  ></span
+                ></a>
+              </div>
+              <a
+                class="product-view haunted-link"
+                href="/offers/the-last-correspondent"
+                aria-label="Inspect the rusty unlisted typewriter with a smudged 666 price tag"
+                ><img
+                  src="/catalogue/typewriter-3.png"
+                  class="machine-image ready"
+                  width="600"
+                  height="420"
+                  alt="An unusually rusty old typewriter with a stained sheet of paper"
+                /><span class="machine-fallback">The Unlisted</span></a
+              >
+            </article>
+            <article class="product" data-product="3">
+              <div class="product-label">
+                <div>
+                  <h3>The Editor</h3>
+                  <p>Oxblood lacquer · c. 1940</p>
+                </div>
+                <span class="price-tag">₹16,400</span>
+              </div>
+              <button
+                class="product-view"
+                data-open-product="3"
+                aria-label="Inspect The Editor, 16,400 rupees"
+              >
+                <img
+                  src="/catalogue/typewriter-4.png"
+                  class="machine-image ready"
+                  width="600"
+                  height="420"
+                  alt="A burgundy mechanical typewriter with polished metal rims"
+                /><span class="machine-fallback">The Editor</span>
+              </button>
+            </article>
+            <article class="product" data-product="4">
+              <div class="product-label">
+                <div>
+                  <h3>The Letter Writer</h3>
+                  <p>Warm ivory · c. 1955</p>
+                </div>
+                <span class="price-tag">₹14,200</span>
+              </div>
+              <button
+                class="product-view"
+                data-open-product="4"
+                aria-label="Inspect The Letter Writer, 14,200 rupees"
+              >
+                <img
+                  src="/catalogue/typewriter-5.png"
+                  class="machine-image ready"
+                  width="600"
+                  height="420"
+                  alt="An ivory typewriter with dark circular keys"
+                /><span class="machine-fallback">The Letter Writer</span>
+              </button>
+            </article>
+            <article class="product" data-product="5">
+              <div class="product-label">
+                <div>
+                  <h3>The Traveller</h3>
+                  <p>Slate blue · c. 1960</p>
+                </div>
+                <span class="price-tag">₹11,600</span>
+              </div>
+              <button
+                class="product-view"
+                data-open-product="5"
+                aria-label="Inspect The Traveller, 11,600 rupees"
+              >
+                <img
+                  src="/catalogue/typewriter-6.png"
+                  class="machine-image ready"
+                  width="600"
+                  height="420"
+                  alt="A muted blue-grey portable typewriter"
+                /><span class="machine-fallback">The Traveller</span>
+              </button>
+            </article>
+          </div>
+          <div class="cabinet-plinth" aria-hidden="true">
+            <span>Collected, one machine at a time.</span>
+            <span>Field &amp; Ribbon</span>
+          </div>
+        </div>
+      </section>
+      <section
+        class="shop-about frame"
+        id="about"
+        aria-labelledby="about-title"
+      >
+        <h2 id="about-title">
+          Nothing here is quite new.<br /><em>That’s the point.</em>
+        </h2>
+        <div>
+          <p>
+            We collect machines with a past. A worn space bar. A letter that
+            lands a little high. Small traces of someone who had something to
+            say.
+          </p>
+          <p class="small-note">
+            A fictional shop for the haX.baby 404 Hackathon. Display collection;
+            no purchases or payments.
+          </p>
+        </div>
+      </section>
+    </main>
+    <footer class="shop-footer frame">
+      <a href="/" class="footer-name">Field <i>&</i> Ribbon</a>
+      <p>Some things are better left unwritten.</p>
+      <span>Made for the lost.</span>
+    </footer>
+    <dialog
+      id="product-dialog"
+      class="product-dialog"
+      aria-labelledby="dialog-title"
+    >
+      <form method="dialog">
+        <button class="dialog-close" aria-label="Close product details">
+          Close
+        </button>
+      </form>
+      <img id="dialog-image" width="600" height="420" alt="" />
+      <h2 id="dialog-title"></h2>
+      <p id="dialog-description"></p>
+      <p id="dialog-price" class="dialog-price"></p>
+      <p class="small-note">A display piece in our fictional shop.</p>
+    </dialog>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
