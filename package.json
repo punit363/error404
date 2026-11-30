@@ -1,0 +1,29 @@
+{
+  "name": "field-and-ribbon",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/server.mjs",
+    "build": "vite build",
+    "preview": "node scripts/server.mjs --production",
+    "check": "node --check src/main.js && node --check src/typewriter.js && node --check src/basement.js && node --check src/correspondent-story.js && node --check src/correspondent-conversation.js && node --check scripts/verify-correspondent-story.mjs && node --check scripts/verify-correspondent-conversation.mjs && node --check src/basement-audio.js && node --check src/walking-gait.js && node --check scripts/verify-walking.mjs && node --check src/room-opening.js && node --check src/catalogue-renderer.js && node --check src/physical-materials.js && node --check src/physical-room.js && node --check src/physical-typewriter.js && node --check src/physical-paper.js && node --check src/physical-mechanics.js && node --check src/physical-scene.js && node --check scripts/server.mjs && node --check scripts/verify-physical-model.mjs && node --check scripts/verify-physical-mechanics.mjs && node --check scripts/verify-physical-room.mjs && node --check src/room-relics.js && node --check src/room-atmosphere.js && node --check src/room-surface-assets.js && node --check src/ownership.js && node --check src/checkout.js && node --check scripts/verify-ownership.mjs",
+    "format": "prettier --write src scripts index.html 404.html checkout/index.html vite.config.js package.json *.md",
+    "test:geometry": "node scripts/verify-physical-model.mjs",
+    "test:mechanics": "node scripts/verify-physical-mechanics.mjs",
+    "test": "npm run test:geometry && npm run test:mechanics && npm run test:room && npm run test:walking && npm run test:story && npm run test:conversation && npm run test:ownership",
+    "test:room": "node scripts/verify-physical-room.mjs",
+    "test:walking": "node scripts/verify-walking.mjs",
+    "test:story": "node scripts/verify-correspondent-story.mjs",
+    "test:conversation": "node scripts/verify-correspondent-conversation.mjs",
+    "test:ownership": "node scripts/verify-ownership.mjs"
+  },
+  "dependencies": {
+    "gsap": "^3.14.2",
+    "three": "^0.182.0"
+  },
+  "devDependencies": {
+    "prettier": "^3.10.1",
+    "vite": "^7.3.0"
+  }
+}
