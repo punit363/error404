@@ -118,6 +118,7 @@ The first two and last two must report `404`; Home and the favicon must report `
 | `scripts/verify-correspondent-story.mjs`        | Story branches, typed suggestions and required ownership-name gate    |
 | `scripts/verify-correspondent-conversation.mjs` | Turn ownership, physical printing queue, pause, skip and draft checks |
 | `scripts/verify-ownership.mjs`                  | Name validation and session-only ownership storage checks             |
+| `scripts/verify-checkout.mjs`                   | Checkout recovery, stale ownership and local confirmation checks      |
 | `scripts/verify-physical-room.mjs`              | Production room geometry, merging and startup checks                  |
 | `scripts/server.mjs`                            | Local development and production server with real 404 responses       |
 | `netlify.toml`                                  | Host configuration                                                    |

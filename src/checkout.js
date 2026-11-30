@@ -13,9 +13,10 @@ const status = document.querySelector("#checkout-status");
 const introduction = document.querySelector("#checkout-introduction");
 const nameInput = document.querySelector("#checkout-name");
 const nameError = document.querySelector("#checkout-name-error");
+let recoveringName = location.hash === "#name-needed";
 
 function render() {
-  const ownership = readOwnership();
+  const ownership = recoveringName ? null : readOwnership();
   summary.hidden = !ownership;
   missing.hidden = Boolean(ownership);
   if (!ownership) {
@@ -49,7 +50,14 @@ document
     }
     nameInput.removeAttribute("aria-invalid");
     nameError.textContent = "";
-    saveOwnership(name);
+    const persisted = saveOwnership(name);
+    recoveringName = false;
+    if (persisted && location.hash === "#name-needed")
+      history.replaceState(
+        history.state,
+        "",
+        location.pathname + location.search,
+      );
     render();
     status.textContent =
       "Your chosen name is on this page. You can complete the fictional checkout.";
@@ -57,5 +65,4 @@ document
   });
 
 render();
-if (!readOwnership() && location.hash === "#name-needed")
-  document.querySelector("#ownership-recovery").open = true;
+if (recoveringName) document.querySelector("#ownership-recovery").open = true;
