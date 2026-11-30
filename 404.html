@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#120f0c" />
+    <meta name="robots" content="noindex" />
+    <meta
+      name="description"
+      content="This page is missing. Something has been left in the basement of Field & Ribbon."
+    />
+    <title>The Unlisted · Page missing · Field & Ribbon</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link
+      rel="preload"
+      href="/fonts/libre-caslon.ttf"
+      as="font"
+      type="font/ttf"
+      crossorigin
+    />
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body class="basement-page" data-state="room">
+    <a class="skip-link" href="#basement-main">Skip to main content</a>
+    <div class="basement-scene" id="basement-scene" aria-hidden="true"></div>
+    <div class="scene-vignette" aria-hidden="true"></div>
+    <header class="basement-header">
+      <a class="basement-wordmark" href="/" aria-label="Field and Ribbon, home"
+        >Field <i>&</i> Ribbon</a
+      >
+      <div class="room-marker">
+        <span class="marker-line" aria-hidden="true"></span
+        ><span>The basement</span>
+      </div>
+      <a class="home-link" href="/" aria-label="Go back home">Go back</a>
+    </header>
+    <main id="basement-main" tabindex="-1">
+      <div class="missing-note">
+        <span class="error-number">404</span>
+        <p>This page is missing.<br />You found something else.</p>
+      </div>
+      <section class="room-caption" aria-labelledby="room-title">
+        <p class="scene-kicker">One item was never catalogued.</p>
+        <h1 id="room-title">It was waiting<br /><em>for someone.</em></h1>
+        <p class="room-instruction">
+          A table. A typewriter. A page left unfinished.
+        </p>
+        <button class="approach-button" id="approach" disabled>
+          <span>Step closer</span
+          ><span class="button-key" aria-hidden="true">Enter</span>
+        </button>
+      </section>
+      <section
+        class="desk-caption"
+        id="desk-caption"
+        hidden
+        aria-labelledby="desk-title"
+      >
+        <p class="scene-kicker">The unlisted typewriter</p>
+        <h2 id="desk-title">The Last<br /><em>Correspondent</em></h2>
+        <p class="story-turn" id="story-turn">The machine is writing.</p>
+        <p id="reply-help">
+          Write your reply on the paper. Enter starts a new line.
+        </p>
+        <div
+          id="reply-suggestions"
+          class="reply-suggestions"
+          aria-label="Suggested replies"
+          hidden
+        >
+          <p class="reply-suggestions-label">
+            Type one of these, or your own reply:
+          </p>
+          <ol id="reply-options"></ol>
+        </div>
+        <p
+          id="reply-error"
+          class="reply-error"
+          role="status"
+          aria-live="polite"
+          hidden
+        ></p>
+        <div class="desk-actions">
+          <div class="reply-actions">
+            <button class="quiet-button" id="focus-paper">Write a reply</button>
+            <button class="quiet-button send-reply" id="send-reply" disabled>
+              Send reply
+            </button>
+            <button class="quiet-button" id="skip-printing" hidden>
+              Read at once
+            </button>
+          </div>
+          <div class="desk-secondary-actions">
+            <button class="quiet-button" id="read-conversation">
+              Read conversation
+            </button>
+            <button class="quiet-button" id="leave-desk">Step away</button>
+          </div>
+          <div class="view-actions">
+            <button class="quiet-button" id="tilt-view" aria-pressed="false">
+              Tilt view
+            </button>
+            <button class="quiet-button" id="read-paper" aria-pressed="false">
+              Read paper
+            </button>
+          </div>
+          <a
+            class="quiet-button story-ending"
+            id="story-ending"
+            href="/checkout/"
+            hidden
+            >Continue to checkout</a
+          >
+        </div>
+      </section>
+      <div class="paper-interface" id="paper-interface" hidden>
+        <div class="paper-contents">
+          <span class="paper-heading">A page left unfinished.</span>
+          <pre
+            class="fallback-transcript"
+            id="fallback-transcript"
+            aria-label="Printed conversation"
+            tabindex="0"
+          ></pre>
+          <label class="sr-only" for="message"
+            >Write on the typewriter paper</label
+          ><textarea
+            id="message"
+            name="message"
+            maxlength="240"
+            readonly
+            spellcheck="false"
+            autocomplete="off"
+            placeholder="Your reply…"
+            aria-describedby="typing-help reply-help"
+          ></textarea
+          ><span class="paper-footer" id="paper-count">0 / 240</span>
+        </div>
+      </div>
+      <div class="fallback-writing" id="fallback-writing" hidden>
+        <p>
+          The scene could not be displayed. You can still write on the page.
+        </p>
+      </div>
+      <p class="sr-only" id="typing-help">
+        This is an authored fictional conversation. Type a suggested reply or
+        write your own words on the paper; the suggestions do not fill in your
+        reply. Enter starts a new line. Use Send reply, or Control or Command
+        and Enter, to send your words. The final reply asks for a name or alias
+        for the local story checkout. Nothing is sent to an external service.
+        Read conversation opens the recovered page as text.
+      </p>
+      <p
+        class="sr-only"
+        id="story-announcement"
+        aria-live="polite"
+        aria-atomic="true"
+      ></p>
+      <div
+        class="scene-status"
+        role="status"
+        aria-live="polite"
+        id="scene-status"
+      >
+        The basement is quiet.
+      </div>
+    </main>
+    <footer class="basement-footer">
+      <span class="location-note" id="location-note"
+        >Below the shop. Beyond the catalogue.</span
+      >
+      <div class="scene-settings">
+        <button id="motion-toggle" aria-pressed="false">Still camera</button
+        ><button id="light-toggle" aria-pressed="false">Steady light</button
+        ><button
+          id="sound-toggle"
+          aria-label="Room sound"
+          aria-pressed="true"
+          title="Mute room sounds"
+          disabled
+        >
+          Sound on
+        </button>
+      </div>
+      <span class="room-hint" id="room-hint"
+        >Move your cursor. Look around.</span
+      >
+    </footer>
+    <dialog
+      class="conversation-dialog"
+      id="conversation-dialog"
+      aria-labelledby="conversation-title"
+    >
+      <form method="dialog">
+        <button class="dialog-close" aria-label="Close recovered page">
+          Close
+        </button>
+      </form>
+      <h2 id="conversation-title">The recovered page</h2>
+      <p class="conversation-intro">A record of what was written here.</p>
+      <ol id="conversation-log"></ol>
+    </dialog>
+    <noscript
+      ><div class="noscript-note">
+        <p>
+          The typewriter needs JavaScript. This address does not exist, but the
+          shop is still open.
+        </p>
+        <a href="/">Return to the shop</a>
+      </div></noscript
+    >
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
