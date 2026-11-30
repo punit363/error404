@@ -1,0 +1,218 @@
+.checkout-page {
+  min-height: 100dvh;
+  background: var(--paper);
+  color: var(--ink);
+}
+.checkout-header,
+.checkout-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 24px var(--space);
+}
+.checkout-wordmark {
+  font-family: var(--serif);
+  font-size: 30px;
+  line-height: 1.1;
+  text-decoration: none;
+}
+.checkout-wordmark i {
+  font-weight: 400;
+}
+.checkout-back {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  font-size: 14px;
+}
+#checkout-main {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 42px var(--space) 72px;
+}
+.checkout-intro {
+  margin-bottom: 44px;
+}
+.checkout-intro h1 {
+  margin: 0 0 20px;
+  font-family: var(--serif);
+  font-size: clamp(64px, 8vw, 112px);
+  font-weight: 400;
+  line-height: 0.95;
+  letter-spacing: -0.04em;
+}
+.checkout-intro p {
+  max-width: 48ch;
+  margin: 0;
+  font-size: 18px;
+  line-height: 1.6;
+}
+.checkout-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.25fr) minmax(280px, 0.75fr);
+  gap: clamp(32px, 6vw, 96px);
+  align-items: start;
+}
+.checkout-product-image {
+  display: grid;
+  place-items: center;
+  min-height: 260px;
+  background: #1b211a;
+  overflow: hidden;
+}
+.checkout-product-image img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.checkout-product h2,
+.checkout-summary h2 {
+  margin: 0 0 18px;
+  font-family: var(--serif);
+  font-size: clamp(32px, 3vw, 44px);
+  font-weight: 400;
+  line-height: 1.05;
+  letter-spacing: -0.025em;
+}
+.checkout-product h2 {
+  margin-top: 24px;
+}
+.checkout-product > p,
+.checkout-summary p {
+  font-size: 16px;
+  line-height: 1.65;
+}
+.ownership-ledger {
+  display: grid;
+  gap: 22px;
+  margin: 30px 0;
+}
+.ownership-ledger > div {
+  display: grid;
+  gap: 5px;
+}
+.ownership-ledger dt {
+  font-size: 14px;
+}
+.ownership-ledger dd {
+  margin: 0;
+  font-family: var(--mono);
+  font-size: 17px;
+  overflow-wrap: anywhere;
+}
+.ownership-ledger .checkout-price {
+  font-family: var(--serif);
+  font-size: 42px;
+  line-height: 1.1;
+}
+.checkout-disclosure {
+  margin-bottom: 20px;
+}
+.possession-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 50px;
+  padding: 14px 20px;
+  border: 0;
+  background: #242a24;
+  color: var(--bone);
+  font-size: 16px;
+}
+.possession-receipt .receipt-line {
+  margin: 12px 0 16px;
+  font-family: var(--serif);
+  font-size: 36px;
+  line-height: 1.1;
+  color: var(--owner-ink);
+}
+.checkout-return {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+.checkout-recovery {
+  margin-top: 26px;
+}
+.checkout-recovery summary {
+  min-height: 44px;
+  padding-block: 10px;
+  cursor: pointer;
+}
+.checkout-recovery form {
+  margin-top: 16px;
+}
+.checkout-recovery label {
+  display: block;
+  margin-bottom: 10px;
+  font-size: 16px;
+}
+.checkout-recovery input {
+  width: 100%;
+  min-height: 48px;
+  padding: 10px 12px;
+  border: 1px solid #665f50;
+  border-radius: 0;
+  background: var(--paper-light);
+  color: var(--ink);
+  font-size: 18px;
+}
+.checkout-page :is(input, summary):focus-visible {
+  outline: 2px solid var(--olive);
+  outline-offset: 5px;
+}
+.checkout-summary .checkout-name-help,
+.checkout-summary .checkout-status {
+  margin-top: 12px;
+  font-size: 14px;
+}
+.checkout-summary .checkout-name-error {
+  margin-top: 10px;
+  color: var(--owner-ink);
+}
+.checkout-footer {
+  align-items: baseline;
+  padding-top: 16px;
+  padding-bottom: 28px;
+}
+.checkout-footer p {
+  margin: 0;
+  font-size: 14px;
+}
+.checkout-footer p:first-child {
+  font-family: var(--serif);
+  font-size: 26px;
+}
+@media (hover: hover) and (pointer: fine) {
+  .possession-button:hover {
+    background: #3b4338;
+  }
+}
+@media (max-width: 740px) {
+  .checkout-layout {
+    grid-template-columns: 1fr;
+    gap: 38px;
+  }
+  #checkout-main {
+    padding-top: 28px;
+    padding-bottom: 44px;
+  }
+  .checkout-intro {
+    margin-bottom: 30px;
+  }
+  .checkout-intro h1 {
+    font-size: 64px;
+  }
+  .checkout-product-image {
+    min-height: 0;
+  }
+  .checkout-footer {
+    align-items: start;
+    flex-direction: column;
+    gap: 8px;
+  }
+}

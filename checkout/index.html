@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#e7e1d3" />
+    <meta name="robots" content="noindex" />
+    <meta
+      name="description"
+      content="The final page of The Last Correspondent. A fictional checkout at Field & Ribbon."
+    />
+    <title>Checkout · The Last Correspondent · Field & Ribbon</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link
+      rel="preload"
+      href="/fonts/libre-caslon.ttf"
+      as="font"
+      type="font/ttf"
+      crossorigin
+    />
+    <link rel="stylesheet" href="/src/style.css" />
+    <link rel="stylesheet" href="/src/checkout.css" />
+  </head>
+  <body class="checkout-page">
+    <a class="skip-link" href="#checkout-main">Skip to checkout</a>
+    <header class="checkout-header">
+      <a class="checkout-wordmark" href="/" aria-label="Field and Ribbon, home"
+        >Field <i>&</i> Ribbon</a
+      >
+      <a class="checkout-back" href="/">Go back</a>
+    </header>
+    <main id="checkout-main" tabindex="-1">
+      <div class="checkout-intro">
+        <h1>Checkout</h1>
+        <p id="checkout-introduction">
+          The final page of The Last Correspondent.
+        </p>
+      </div>
+      <div class="checkout-layout">
+        <section
+          class="checkout-product"
+          aria-labelledby="checkout-product-title"
+        >
+          <div class="checkout-product-image">
+            <img
+              src="/catalogue/typewriter-3.png"
+              width="720"
+              height="510"
+              alt="The rusty unlisted typewriter, with its stained paper still in the roller"
+            />
+          </div>
+          <h2 id="checkout-product-title">The Unlisted</h2>
+          <p>
+            Black iron. A worn ribbon.<br />One page that never stayed blank.
+          </p>
+        </section>
+        <section
+          class="checkout-summary"
+          aria-labelledby="checkout-summary-title"
+        >
+          <h2 id="checkout-summary-title">A change of hands.</h2>
+          <p class="checkout-disclosure">
+            Fictional checkout. No payment is collected.
+          </p>
+          <div id="ownership-summary" hidden>
+            <dl class="ownership-ledger">
+              <div>
+                <dt>Previous owner</dt>
+                <dd>Elias Venn</dd>
+              </div>
+              <div>
+                <dt>New owner</dt>
+                <dd id="checkout-owner"></dd>
+              </div>
+              <div>
+                <dt>Display price</dt>
+                <dd class="checkout-price">₹666</dd>
+              </div>
+            </dl>
+            <button class="possession-button" id="confirm-possession">
+              Confirm possession
+            </button>
+            <div class="possession-receipt" id="possession-receipt" hidden>
+              <p class="receipt-line">It has your name now.</p>
+              <p>
+                The machine is claimed in this story. The shop is still open.
+              </p>
+              <a class="checkout-return" href="/">Return to the shop</a>
+            </div>
+          </div>
+          <div id="ownership-missing" hidden>
+            <p>No new owner has been written on this page yet.</p>
+            <a class="checkout-return" href="/offers/the-last-correspondent"
+              >Return to the typewriter</a
+            >
+            <details class="checkout-recovery" id="ownership-recovery">
+              <summary>My name did not follow me here</summary>
+              <form id="ownership-recovery-form">
+                <label for="checkout-name">Your chosen name or alias</label>
+                <input
+                  id="checkout-name"
+                  name="story-name"
+                  type="text"
+                  maxlength="80"
+                  autocomplete="off"
+                  autocapitalize="words"
+                  required
+                  aria-describedby="checkout-name-help checkout-name-error"
+                />
+                <p class="checkout-name-help" id="checkout-name-help">
+                  Use up to 40 letters, numbers, spaces, periods, apostrophes or
+                  hyphens. Include at least one letter.
+                </p>
+                <p
+                  class="checkout-name-error"
+                  id="checkout-name-error"
+                  role="status"
+                ></p>
+                <button class="possession-button" type="submit">
+                  Use this name
+                </button>
+              </form>
+            </details>
+          </div>
+          <p
+            class="checkout-status"
+            id="checkout-status"
+            role="status"
+            aria-live="polite"
+          ></p>
+          <noscript
+            ><p>
+              This fictional checkout needs JavaScript to read the name from
+              your tab. <a href="/">Go back home</a>.
+            </p></noscript
+          >
+        </section>
+      </div>
+    </main>
+    <footer class="checkout-footer">
+      <p>Field & Ribbon</p>
+      <p>Some things are better left unwritten.</p>
+    </footer>
+    <script type="module" src="/src/checkout.js"></script>
+  </body>
+</html>
