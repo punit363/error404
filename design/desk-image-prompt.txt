@@ -1,0 +1,5 @@
+Tool: OpenAI built-in imagegen (image edit), 30 November 2026.
+Input: design/references/desk-topdown.png, supplied by the builder.
+Output: design/references/desk-blank.png; runtime JPEG: public/room/desk-blank.jpg.
+
+Use case: precise-object-edit. Asset type: background plate for an interactive haunted typewriter writing interface. Edit target: the attached overhead photograph/render. Remove ONLY the illegible black typing and letter marks from the single sheet of paper fed into the typewriter at the top center. Leave that sheet blank for real browser text. Preserve its dark golden aged paper texture, creases, stains, torn edges, curled shape, and lighting. Keep EVERYTHING ELSE unchanged: exact top-down camera, framing, 16:9 aspect ratio, all round keys and their positions, rusted iron body, exposed fan of typebars, two ribbon spools, carriage, platen, handle, scattered papers, wooden desk, shadows and warm dim amber exposure. Do not redraw, rearrange or crop the machine. No new text, symbols, objects, logos or watermarks. This is a narrowly targeted removal of existing ink from the central sheet only.
